@@ -1,0 +1,21 @@
+repository_type: pipeline
+
+nf_core_version: 3.4.0
+
+lint:
+  files_exist:
+    - conf/igenomes.config
+    - conf/igenomes_ignored.config
+
+template:
+  org: nf-core
+  name: testdevcontainer
+  description: Test patch 1 Ducol Dingo
+  author: julian Flesch
+  version: 1.0.0dev
+  force: true
+  outdir: .
+  skip_features:
+    - igenomes
+    - gpu
+  is_nfcore: true
